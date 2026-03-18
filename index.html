@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Portfolio</title>
+  
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&family=Source+Sans+3:wght@300;400;500;600&display=swap" rel="stylesheet">
+  
+  <!-- Font Awesome for Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ============================================
+       NAVIGATION
+       Edit: Change navLinks in script.js
+    ============================================ -->
+  <nav class="navbar" id="navbar">
+    <div class="container nav-container">
+      <a href="#home" class="logo" id="logo">
+        <span class="logo-text">NITISH KUMAR SINGH</span><span class="logo-accent">lio</span>
+      </a>
+      
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#skills" class="nav-link">Skills</a></li>
+        <li><a href="#qualifications" class="nav-link">Qualifications</a></li>
+        <li><a href="#projects" class="nav-link">Projects</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+      </ul>
+      
+      <div class="nav-actions">
+        <!-- Theme Toggle Button -->
+        <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">
+          <i class="fas fa-moon"></i>
+        </button>
+        
+        <!-- Mobile Menu Toggle -->
+        <button class="mobile-toggle" id="mobileToggle" aria-label="Toggle menu">
+          <span class="hamburger"></span>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Mobile Menu Overlay -->
+  <div class="mobile-overlay" id="mobileOverlay"></div>
+  <div class="mobile-menu" id="mobileMenu">
+    <ul class="mobile-nav-links">
+      <li><a href="#about" class="mobile-nav-link">About</a></li>
+      <li><a href="#skills" class="mobile-nav-link">Skills</a></li>
+      <li><a href="#qualifications" class="mobile-nav-link">Qualifications</a></li>
+      <li><a href="#projects" class="mobile-nav-link">Projects</a></li>
+      <li><a href="#contact" class="mobile-nav-link">Contact</a></li>
+    </ul>
+  </div>
+
+  <!-- ============================================
+       HERO SECTION
+       Edit: Change hero data in script.js
+    ============================================ -->
+  <section class="hero" id="home">
+    <div class="hero-bg">
+      <div class="shape shape-1"></div>
+      <div class="shape shape-2"></div>
+      <div class="shape shape-3"></div>
+    </div>
+    <div class="container hero-content">
+      <div class="hero-text">
+        <p class="hero-greeting">Hello, I'm</p>
+        <h1 class="hero-name" id="heroName">NITISH</h1>
+        <p class="hero-title">
+          <span class="typing-text" id="typingText">Web Developer</span>
+          <span class="typing-cursor">|</span>
+        </p>
+        <p class="hero-description" id="heroDescription">Creating beautiful digital experiences with modern web technologies.</p>
+        <div class="hero-cta">
+          <a href="#contact" class="btn btn-primary">Get In Touch</a>
+          <a href="#projects" class="btn btn-secondary">View Work</a>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <div class="hero-avatar">
+          <div class="avatar-placeholder" id="avatarPlaceholder">YN</div>
+        </div>
+      </div>
+    </div>
+    <a href="#about" class="scroll-indicator">
+      <i class="fas fa-chevron-down"></i>
+    </a>
+  </section>
+
+  <!-- ============================================
+       ABOUT SECTION
+       Edit: Change bio in script.js
+    ============================================ -->
+  <section class="about section" id="about">
+    <div class="container">
+      <div class="section-header reveal">
+        <h2 class="section-title">About Me</h2>
+        <p class="section-subtitle">Get to know me better</p>
+      </div>
+      
+      <div class="about-content">
+        <div class="about-image reveal">
+          <div class="image-wrapper">
+            <div class="profile-placeholder" id="profilePlaceholder">
+              <span>Your Photo</span>
+            </div>
+          </div>
+        </div>
+        
+        <div class="about-text reveal">
+          <h3 class="about-heading">Who I Am</h3>
+          <div id="bioContent">
+            <p>I am Nitish, a passionate and dedicated B.Tech Computer Science Engineering student specializing in Full Stack Development. I have a strong foundation in web technologies including HTML5, CSS3, JavaScript, and React, along with hands-on experience using Git and GitHub for version control.
+I am highly interested in building modern, responsive, and user-friendly web applications. I enjoy solving real-world problems through code and continuously strive to improve my technical and problem-solving skills. My goal is to start my career as a Full Stack Developer, gain industry experience, and gradually advance towards becoming a DevOps Engineer.
+I am a quick learner, adaptable, and committed to continuous growth in the field of software development. I actively work on projects and practice coding to strengthen my development skills and stay updated with the latest technologies.</p>
+          </div>
+          
+          <div class="about-info">
+            <div class="info-item">
+              <i class="fas fa-map-marker-alt"></i>
+              <span id="location">Your City, Country</span>
+            </div>
+            <div class="info-item">
+              <i class="fas fa-envelope"></i>
+              <span id="email">your.email@example.com</span>
+            </div>
+            <div class="info-item">
+              <i class="fas fa-briefcase"></i>
+              <span id="availability">Available for freelance work</span>
+            </div>
+          </div>
+          
+          <a href="#" class="btn btn-primary" id="downloadCvBtn">
+            <i class="fas fa-download"></i>
+            Download CV
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================
+       SKILLS SECTION
+       Edit: Change skills array in script.js
+    ============================================ -->
+  <section class="skills section" id="skills">
+    <div class="container">
+      <div class="section-header reveal">
+        <h2 class="section-title">Skills</h2>
+        <p class="section-subtitle">Technologies I work with</p>
+      </div>
+      
+      <div class="skills-grid" id="skillsGrid">
+        <!-- Skills will be populated by JavaScript -->
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================
+       QUALIFICATIONS SECTION
+       Edit: Change qualifications array in script.js
+    ============================================ -->
+  <section class="qualifications section" id="qualifications">
+    <div class="container">
+      <div class="section-header reveal">
+        <h2 class="section-title">Qualifications</h2>
+        <p class="section-subtitle">My educational journey</p>
+      </div>
+      
+      <div class="timeline" id="timeline">
+        <!-- Timeline items will be populated by JavaScript -->
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================
+       PROJECTS SECTION
+       Edit: Change projects array in script.js
+    ============================================ -->
+  <section class="projects section" id="projects">
+    <div class="container">
+      <div class="section-header reveal">
+        <h2 class="section-title">Projects</h2>
+        <p class="section-subtitle">Some of my recent work</p>
+      </div>
+      
+      <div class="projects-grid" id="projectsGrid">
+        <!-- Projects will be populated by JavaScript -->
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================
+       CONTACT SECTION
+       Edit: Change contact info in script.js
+    ============================================ -->
+  <section class="contact section" id="contact">
+    <div class="container">
+      <div class="section-header reveal">
+        <h2 class="section-title">Get In Touch</h2>
+        <p class="section-subtitle">Let's work together</p>
+      </div>
+      
+      <div class="contact-content">
+        <div class="contact-form-wrapper reveal">
+          <form class="contact-form" id="contactForm">
+            <div class="form-group">
+              <label for="name">Name</label>
+              <input type="text" id="name" name="name" placeholder="Your Name" required>
+              <span class="form-error" id="nameError"></span>
+            </div>
+            
+            <div class="form-group">
+              <label for="email">Email</label>
+              <input type="email" id="email" name="email" placeholder="your.email@example.com" required>
+              <span class="form-error" id="emailError"></span>
+            </div>
+            
+            <div class="form-group">
+              <label for="message">Message</label>
+              <textarea id="message" name="message" rows="5" placeholder="Your message..." required></textarea>
+              <span class="form-error" id="messageError"></span>
+            </div>
+            
+            <button type="submit" class="btn btn-primary btn-full">
+              <span class="btn-text">Send Message</span>
+              <span class="btn-loading"><i class="fas fa-spinner fa-spin"></i></span>
+            </button>
+            
+            <div class="form-success" id="formSuccess">
+              <i class="fas fa-check-circle"></i>
+              <p>Message sent successfully! I'll get back to you soon.</p>
+            </div>
+          </form>
+        </div>
+        
+        <div class="contact-info reveal">
+          <div class="info-card">
+            <h3>Contact Information</h3>
+            <p>Feel free to reach out for collaborations, questions, or just to say hello!</p>
+            
+            <div class="contact-details">
+              <div class="contact-item">
+                <i class="fas fa-envelope"></i>
+                <span id="contactEmail">your.email@example.com</span>
+              </div>
+              <div class="contact-item">
+                <i class="fas fa-map-marker-alt"></i>
+                <span id="contactLocation">Your Location</span>
+              </div>
+            </div>
+            
+            <div class="social-links" id="socialLinks">
+              <!-- Social links will be populated by JavaScript -->
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================
+       FOOTER
+    ============================================ -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-content">
+        <p class="copyright" id="copyright">
+          &copy; 2026 Nitish Kumar Singh. All rights reserved.
+        </p>
+        <a href="#home" class="back-to-top">
+          <i class="fas fa-arrow-up"></i>
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- JavaScript -->
+  <script src="script.js"></script>
+</body>
+</html>
